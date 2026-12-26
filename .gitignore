@@ -1,0 +1,12 @@
+node_modules/
+
+# Segredos: nunca versionar
+.env
+.env.*
+!.env.example
+
+# Dados locais do Copilot (sessões e cache)
+.copilot-data/
+
+.DS_Store
+*.log

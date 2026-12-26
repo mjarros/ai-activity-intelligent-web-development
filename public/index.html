@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Perguntaí</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body data-tela="inicio">
+  <p id="aviso-demo" class="aviso-demo" hidden>Modo demonstração: as respostas são fixas e não vêm do GitHub Copilot.</p>
+
+  <header class="topo">
+    <h1><a href="/" id="logo" class="logo" aria-label="Perguntaí, página inicial"><span>P</span><span>e</span><span>r</span><span>g</span><span>u</span><span>n</span><span>t</span><span>a</span><span>í</span></a></h1>
+
+    <form id="busca" class="busca" role="search">
+      <div class="caixa">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+        <input id="campo-busca" name="pergunta" type="search" aria-label="Pergunte ao Copilot" autocomplete="off" required autofocus>
+      </div>
+      <div class="botoes">
+        <button type="submit">Perguntar</button>
+        <button type="button" id="sorte">Estou sem ideias</button>
+      </div>
+    </form>
+  </header>
+
+  <main id="conversa" class="conversa" aria-live="polite"></main>
+
+  <form id="continuar" class="continuar">
+    <div class="caixa">
+      <input id="campo-continuar" name="pergunta" type="text" aria-label="Continuar a conversa" placeholder="Continuar a conversa" autocomplete="off" required>
+      <button type="submit" id="enviar">Enviar</button>
+      <button type="button" id="parar" hidden>Parar</button>
+    </div>
+  </form>
+
+  <footer class="rodape">
+    <span>Respostas geradas por IA podem conter erros.</span>
+    <span id="restantes"></span>
+  </footer>
+</body>
+</html>
